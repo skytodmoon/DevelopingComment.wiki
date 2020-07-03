@@ -1,1 +1,3 @@
-Welcome to the DevelopingComment wiki!
+多年漂泊，未在意脚下的👣
+记录下自己的开发生活
+让开发充满情调和生活气息
